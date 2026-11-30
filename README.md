@@ -2,7 +2,7 @@
 
 **Full-Stack Product Engineer** — building and shipping SaaS products, D2C e-commerce storefronts, and client web platforms end to end.
 
-B.Tech CSE (AI/ML), graduating Jun 2027 · Available for full-time or Intern+PPO in **Bengaluru / Remote**.
+B.Tech Computer Science & Engineering, graduating Jun 2027 · Bengaluru / Remote.
 
 - **Email:** [aryannirmal1109@gmail.com](mailto:aryannirmal1109@gmail.com)
 - **LinkedIn:** [linkedin.com/in/aryannirmal](https://www.linkedin.com/in/aryannirmal)
@@ -21,7 +21,7 @@ Active SaaS and client production repositories are private for customer and IP s
 | **Defence Simplified** *(Client)* | EdTech platform & timed Psychometric / PQ Exam Portal for NDA/CDS/SPI prep | React, TypeScript, Vite, Supabase — timed psychometric exam runner, printable paper workflows, SQL migrations & RLS role-escalation fix | [defencesimplified.in](https://defencesimplified.in) |
 | **Pickle Haus** *(Client)* | Production web platform rebuild for a live consumer brand | Next.js, TypeScript — end-to-end storefront rebuild & production launch *(attributed in site footer)* | [picklehaus.in](https://picklehaus.in) |
 | **Sideline Media** *(Client)* | Marketing site + admin CMS for a pickleball media production house | Next.js 14, TypeScript, Tailwind CSS, Framer Motion — custom `/admin` dashboard & API routes for managing drops and sponsors | [sideline-media-web.vercel.app](https://sideline-media-web.vercel.app) |
-| **CertiFast** | Client-side bulk certificate studio from Slides/PPTX/Excel with public verification | React, Vite, `JSZip`, `jsPDF`, `xlsx`, Supabase, **Razorpay** — custom `.pptx` OOXML parser (EMU scaling & split `<a:r>` merge-tag reassembly) running 100% in-browser | [Live Demo](https://certificate-generator-one-rosy.vercel.app) |
+| **CertiFast** | Client-side bulk certificate generation engine from Slides/PPTX/Excel with public verification | React, Vite, `JSZip`, `jsPDF`, `xlsx`, Supabase, **Razorpay** — custom `.pptx` OOXML parser (EMU scaling & split `<a:r>` merge-tag reassembly) running 100% in-browser | [Live Demo](https://certificate-generator-one-rosy.vercel.app) |
 
 ---
 
