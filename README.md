@@ -10,6 +10,18 @@ B.Tech Computer Science & Engineering, graduating Jun 2027 · Bengaluru / Remote
 
 ---
 
+### AI Systems (Open Source, With Evals)
+
+| Repository | Focus | Stack | Links |
+| --- | --- | --- | --- |
+| **Reprofix** | Self-verifying coding agent — reproduces the bug before any edit, writes the smallest fix, proves it with before/after tests. **18/20** real bugs reproduced, **15/20 shipped**, ~**₹0.94/fix** | Python, FastAPI, pytest | [Code](https://github.com/aryan-nirmal/reprofix) |
+| **llm-router** | Multi-model LLM gateway — routing by cost/quality/latency, semantic caching (TF-IDF, **0.85** threshold), fallback, per-request cost/latency logging. **50/50** routing eval, **11/11 tests** | Python, FastAPI | [Code](https://github.com/aryan-nirmal/llm-router) |
+| **Distributed Task Queue** | Priority scheduling (`ZSET`), exponential backoff retries, per-worker rate limiting & live SSE dashboard — **~2,350 terminal tasks/min** across 4 workers, **4,700 attempts/min** under 50% failure injection — reproducible benchmarks in repo | Python, FastAPI, Redis, Docker | [Live](https://distributed-job-queue-system-chi.vercel.app) · [Code](https://github.com/aryan-nirmal/distributed-job-queue-system) |
+| **LLM Observability Platform** | FastAPI middleware logging tokens, spend, and p50/p95 latency — diagnosed blocking-call serialization, fixed async + non-blocking logging: **2.9 → 29.5 req/s**, **~86% lower p95**, before/after benchmarks in repo | Python, FastAPI, SQLAlchemy | [Code](https://github.com/aryan-nirmal/llm-observability-platform) |
+| **Offline LLM CLI** | Local-first CLI inference wrapper with session persistence via Ollama | Python, Ollama | [Code](https://github.com/aryan-nirmal/offline-llm-cli) |
+
+---
+
 ### Shipped Production Work
 
 Active SaaS and client production repositories are private for customer and IP security; live deployments and engineering scope below:
@@ -22,18 +34,6 @@ Active SaaS and client production repositories are private for customer and IP s
 | **Defence Simplified** *(Client)* | EdTech platform & timed psychometric exam portal for NDA/CDS/SPI prep — **100+ candidates tested**, 1-page A4 candidate dossier reports | React, TypeScript, Vite, Supabase — timed exam runner, printable report workflows, SQL migrations & RLS | [defencesimplified.in](https://defencesimplified.in) |
 | **Pickle Haus** *(Client)* | Production storefront rebuild for a live consumer brand | Next.js, TypeScript — end-to-end rebuild & production launch | [picklehaus.in](https://picklehaus.in) |
 | **Sideline Media** *(Client)* | Marketing site + admin CMS for a pickleball media production house | Next.js 14, TypeScript, Tailwind CSS, Framer Motion — custom `/admin` dashboard & API routes | [Live](https://sideline-media-web.vercel.app) |
-
----
-
-### Open-Source Systems
-
-| Repository | Focus | Stack | Links |
-| --- | --- | --- | --- |
-| **Reprofix** | Self-verifying coding agent — reproduces the bug before any edit, writes the smallest fix, proves it with before/after tests. **18/20** real bugs reproduced, **15/20 shipped**, ~**₹0.94/fix** | Python, FastAPI, pytest | [Code](https://github.com/aryan-nirmal/reprofix) |
-| **llm-router** | Multi-model LLM gateway — routing by cost/quality/latency, semantic caching (TF-IDF, **0.85** threshold), fallback, per-request cost/latency logging. **50/50** routing eval, **11/11 tests** | Python, FastAPI | [Code](https://github.com/aryan-nirmal/llm-router) |
-| **Distributed Task Queue** | Priority scheduling (`ZSET`), exponential backoff retries, per-worker rate limiting & live SSE dashboard — **~2,350 terminal tasks/min** across 4 workers, **4,700 attempts/min** under 50% failure injection — reproducible benchmarks in repo | Python, FastAPI, Redis, Docker | [Live](https://distributed-job-queue-system-chi.vercel.app) · [Code](https://github.com/aryan-nirmal/distributed-job-queue-system) |
-| **LLM Observability Platform** | FastAPI middleware logging tokens, spend, and p50/p95 latency — diagnosed blocking-call serialization, fixed async + non-blocking logging: **2.9 → 29.5 req/s**, **~86% lower p95**, before/after benchmarks in repo | Python, FastAPI, SQLAlchemy | [Code](https://github.com/aryan-nirmal/llm-observability-platform) |
-| **Offline LLM CLI** | Local-first CLI inference wrapper with session persistence via Ollama | Python, Ollama | [Code](https://github.com/aryan-nirmal/offline-llm-cli) |
 
 ---
 
