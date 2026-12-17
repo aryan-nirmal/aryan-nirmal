@@ -44,4 +44,4 @@ Active SaaS and client production repositories are private for customer and IP s
 - **AI/LLM:** LLM routing & fallback, semantic caching, evaluation harnesses, agent tool loops, cost/latency observability
 - **Commerce & Infra:** Razorpay, Shiprocket, Google OAuth, HMAC webhooks, Vercel, Cloudflare
 
-Open to product engineering and forward-deployed engineering roles.
+Open to engineering roles.
